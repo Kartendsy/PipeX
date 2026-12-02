@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "DRD",
+    "III"
+  ],
+  "key": {
+    "I": { "type": "forge:ore_dict", "ore": "ingotIron" },
+    "D": { "item": "minecraft:dropper" },
+    "R": { "type": "forge:ore_dict", "ore": "dustRedstone" }
+  },
+  "result": {
+    "item": "pipex:item_pipe",
+    "count": 16
+  }
+}

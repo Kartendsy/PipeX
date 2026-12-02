@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    " FI",
+    "I  "
+  ],
+  "key": {
+    "I": { "type": "forge:ore_dict", "ore": "ingotIron" },
+    "F": { "item": "minecraft:flint" }
+  },
+  "result": {
+    "item": "pipex:wrench",
+    "count": 1
+  }
+}

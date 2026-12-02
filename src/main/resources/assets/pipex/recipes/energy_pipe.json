@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "GRG",
+    "III"
+  ],
+  "key": {
+    "I": { "type": "forge:ore_dict", "ore": "ingotIron" },
+    "G": { "type": "forge:ore_dict", "ore": "ingotGold" },
+    "R": { "type": "forge:ore_dict", "ore": "blockRedstone" }
+  },
+  "result": {
+    "item": "pipex:energy_pipe",
+    "count": 16
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "pipex:block/fluid_core",
+  "textures": {
+    "core": "pipex:blocks/fluid_core"
+  }
+}

@@ -1,0 +1,8 @@
+itemGroup.pipex=PipeX
+tile.pipex.item_pipe.name=Item Pipe
+tile.pipex.fluid_pipe.name=Fluid Pipe
+tile.pipex.energy_pipe.name=Energy Pipe
+item.pipex.wrench.name=Pipe Wrench
+item.pipex.upgrade_basic.name=Basic Pipe Upgrade
+item.pipex.upgrade_improved.name=Improved Pipe Upgrade
+item.pipex.upgrade_advanced.name=Advanced Pipe Upgrade

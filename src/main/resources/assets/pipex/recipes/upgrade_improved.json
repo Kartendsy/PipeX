@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GRG",
+    "RUR",
+    "GRG"
+  ],
+  "key": {
+    "G": { "type": "forge:ore_dict", "ore": "ingotGold" },
+    "R": { "type": "forge:ore_dict", "ore": "dustRedstone" },
+    "U": { "item": "pipex:upgrade_basic" }
+  },
+  "result": {
+    "item": "pipex:upgrade_improved",
+    "count": 1
+  }
+}

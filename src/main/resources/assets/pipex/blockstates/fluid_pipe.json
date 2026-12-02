@@ -1,0 +1,19 @@
+{
+  "multipart": [
+    { "apply": { "model": "pipex:fluid_core" } },
+
+    { "when": { "north": "connected|extract" }, "apply": { "model": "pipex:fluid_arm" } },
+    { "when": { "east":  "connected|extract" }, "apply": { "model": "pipex:fluid_arm", "y": 90 } },
+    { "when": { "south": "connected|extract" }, "apply": { "model": "pipex:fluid_arm", "y": 180 } },
+    { "when": { "west":  "connected|extract" }, "apply": { "model": "pipex:fluid_arm", "y": 270 } },
+    { "when": { "up":    "connected|extract" }, "apply": { "model": "pipex:fluid_arm", "x": 270 } },
+    { "when": { "down":  "connected|extract" }, "apply": { "model": "pipex:fluid_arm", "x": 90 } },
+
+    { "when": { "north": "extract" }, "apply": { "model": "pipex:fluid_extract" } },
+    { "when": { "east":  "extract" }, "apply": { "model": "pipex:fluid_extract", "y": 90 } },
+    { "when": { "south": "extract" }, "apply": { "model": "pipex:fluid_extract", "y": 180 } },
+    { "when": { "west":  "extract" }, "apply": { "model": "pipex:fluid_extract", "y": 270 } },
+    { "when": { "up":    "extract" }, "apply": { "model": "pipex:fluid_extract", "x": 270 } },
+    { "when": { "down":  "extract" }, "apply": { "model": "pipex:fluid_extract", "x": 90 } }
+  ]
+}

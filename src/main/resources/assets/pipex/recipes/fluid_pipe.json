@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "BRB",
+    "III"
+  ],
+  "key": {
+    "I": { "type": "forge:ore_dict", "ore": "ingotIron" },
+    "B": { "item": "minecraft:bucket" },
+    "R": { "type": "forge:ore_dict", "ore": "dustRedstone" }
+  },
+  "result": {
+    "item": "pipex:fluid_pipe",
+    "count": 16
+  }
+}

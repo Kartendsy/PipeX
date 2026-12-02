@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DBD",
+    "BUB",
+    "DBD"
+  ],
+  "key": {
+    "D": { "type": "forge:ore_dict", "ore": "gemDiamond" },
+    "B": { "type": "forge:ore_dict", "ore": "blockRedstone" },
+    "U": { "item": "pipex:upgrade_improved" }
+  },
+  "result": {
+    "item": "pipex:upgrade_advanced",
+    "count": 1
+  }
+}

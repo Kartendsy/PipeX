@@ -1,0 +1,6 @@
+{
+  "parent": "pipex:block/item_core",
+  "textures": {
+    "core": "pipex:blocks/item_core"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "pipex:block/energy_core",
+  "textures": {
+    "core": "pipex:blocks/energy_core"
+  }
+}

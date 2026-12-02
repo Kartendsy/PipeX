@@ -1,0 +1,20 @@
+{
+  "credit": "Made with Blockbench",
+  "textures": {
+    "arm": "pipex:blocks/energy_arm",
+    "particle": "pipex:blocks/energy_arm"
+  },
+  "elements": [
+    {
+      "name": "pipe_arm",
+      "from": [6, 6, 0],
+      "to": [10, 10, 6],
+      "faces": {
+        "east": {"uv": [0, 0, 16, 16], "texture": "#arm"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#arm"},
+        "up":   {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#arm"},
+        "down": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#arm"}
+      }
+    }
+  ]
+}
